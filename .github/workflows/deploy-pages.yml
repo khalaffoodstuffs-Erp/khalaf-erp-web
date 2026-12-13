@@ -1,4 +1,4 @@
-name: Deploy Silsila ERP Web
+name: Deploy Khalaf ERP Web
 
 on:
   workflow_dispatch:
@@ -24,7 +24,7 @@ jobs:
       - name: Checkout public deployment repository
         uses: actions/checkout@v4
 
-      - name: Checkout private Silsila ERP source
+      - name: Checkout private Khalaf ERP source
         uses: actions/checkout@v4
         with:
           repository: khalaffoodstuffs-Erp/silsila-erp
@@ -40,7 +40,7 @@ jobs:
 
       - name: Generate web platform files
         working-directory: source/mobile
-        run: flutter create --platforms=android,ios,web --org com.silsila.erp --project-name silsila .
+        run: flutter create --platforms=android,ios,web --org com.khalaf.erp --project-name khalaf .
 
       - name: Remove generated sample test
         working-directory: source/mobile
@@ -50,7 +50,7 @@ jobs:
         working-directory: source/mobile
         run: flutter pub get
 
-      - name: Generate official Silsila web icon
+      - name: Generate official Khalaf web icon
         working-directory: source/mobile
         run: dart run flutter_launcher_icons
 
@@ -91,7 +91,7 @@ jobs:
     name: Build Android APK
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout private Silsila ERP source
+      - name: Checkout private Khalaf ERP source
         uses: actions/checkout@v4
         with:
           repository: khalaffoodstuffs-Erp/silsila-erp
@@ -107,13 +107,13 @@ jobs:
 
       - name: Generate Android project files
         working-directory: source/mobile
-        run: flutter create --platforms=android,ios,web --org com.silsila.erp --project-name silsila .
+        run: flutter create --platforms=android,ios,web --org com.khalaf.erp --project-name khalaf .
 
       - name: Install dependencies
         working-directory: source/mobile
         run: flutter pub get
 
-      - name: Generate official Silsila app icons
+      - name: Generate official Khalaf app icons
         working-directory: source/mobile
         run: dart run flutter_launcher_icons
 
@@ -136,7 +136,7 @@ jobs:
       - name: Upload Android APK
         uses: actions/upload-artifact@v4
         with:
-          name: silsila-android-apk
+          name: khalaf-android-apk
           path: source/mobile/build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
           retention-days: 14
