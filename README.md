@@ -1,4 +1,4 @@
-# Silsila ERP Web Deployment
+# Khalaf ERP Web Deployment
 
 This repository contains the GitHub Pages deployment workflow only. The actual application source remains in the private repository:
 
@@ -12,7 +12,7 @@ This repository contains the GitHub Pages deployment workflow only. The actual a
 2. Grant it **Contents: Read-only** access (plus repository metadata, which GitHub requires).
 3. In this repository, open **Settings → Secrets and variables → Actions → New repository secret**.
 4. Set the secret name to `SOURCE_REPO_TOKEN` and paste the token value. Never put the token in a commit or chat.
-5. Open **Actions → Deploy Silsila ERP Web → Run workflow**.
+5. Open **Actions → Deploy Khalaf ERP Web → Run workflow**.
 
 The workflow checks out the private source, builds Flutter Web with the correct Pages base path, and deploys the compiled site. The private source repository is not copied into this public repository.
 
@@ -23,7 +23,7 @@ The dashboard now uses a responsive Arabic RTL ERP shell with a persistent deskt
 Dashboard update: executive overview with right-side main navigation and left-side notifications and quick access panels.
 
 
-Official application shell: responsive Arabic RTL dashboard with the original Silsila logo, right-side navigation, central executive overview, and left-side alerts and quick actions.
+Official application shell: responsive Arabic RTL dashboard with the original Khalaf logo, right-side navigation, central executive overview, and left-side alerts and quick actions.
 
 
 ## Latest application source validation
@@ -115,7 +115,7 @@ The latest Flutter source revision adds a richer responsive executive dashboard 
 
 ## Crystal Galaxy interface direction
 
-The latest Flutter source introduces a Crystal Galaxy visual direction for the Silsila ERP shell: deep-space violet gradients in the application bar and navigation, luminous orange accents, softly tinted lavender workspace canvas, translucent crystal-style module surfaces, refined borders and layered glow shadows. The executive dashboard hero and module cards are updated while keeping the Arabic RTL layout and existing navigation behavior. Source commits: d4f4b1e6d3e82fa4b456aa43d3486f848bd9e6fe and aefa4dd671c1e5605c88c0c96d737385ca9104c8.
+The latest Flutter source introduces a Crystal Galaxy visual direction for the Khalaf ERP shell: deep-space violet gradients in the application bar and navigation, luminous orange accents, softly tinted lavender workspace canvas, translucent crystal-style module surfaces, refined borders and layered glow shadows. The executive dashboard hero and module cards are updated while keeping the Arabic RTL layout and existing navigation behavior. Source commits: d4f4b1e6d3e82fa4b456aa43d3486f848bd9e6fe and aefa4dd671c1e5605c88c0c96d737385ca9104c8.
 
 
 ## Workspace syntax repair
@@ -128,7 +128,7 @@ The latest source update corrected the Dart widget-list and treasury dialog synt
 
 ## Latest source refresh
 
-The deployment workflow checks out the Flutter application from `khalaffoodstuffs-Erp/silsila-erp` on `mobile/flutter-app`. Latest UI refinement: official Silsila branding is now used in the guest workspace header and navigation (`dae508306e717074380a0e6f499a84ad7fe8941f`).
+The deployment workflow checks out the Flutter application from `khalaffoodstuffs-Erp/silsila-erp` on `mobile/flutter-app`. Latest UI refinement: official Khalaf branding is now used in the guest workspace header and navigation (`dae508306e717074380a0e6f499a84ad7fe8941f`).
 
 
 Executive dashboard refinement: `fb7a2a1d3359dd59afef6ebb03fba2fa74b37ee6`.
