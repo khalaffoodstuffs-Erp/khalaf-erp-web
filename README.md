@@ -2,13 +2,13 @@
 
 This repository contains the GitHub Pages deployment workflow only. The actual application source remains in the private repository:
 
-- Source: https://github.com/khalaffoodstuffs-Erp/silsila-erp
+- Source: https://github.com/khalaffoodstuffs-Erp/khalaf-erp
 - Branch: `mobile/flutter-app`
 - Web app is built from `mobile/` and published to GitHub Pages.
 
 ## One-time setup
 
-1. Create a GitHub fine-grained personal access token for the private source repository `silsila-erp`.
+1. Create a GitHub fine-grained personal access token for the private source repository `khalaf-erp`.
 2. Grant it **Contents: Read-only** access (plus repository metadata, which GitHub requires).
 3. In this repository, open **Settings → Secrets and variables → Actions → New repository secret**.
 4. Set the secret name to `SOURCE_REPO_TOKEN` and paste the token value. Never put the token in a commit or chat.
@@ -30,7 +30,7 @@ Official application shell: responsive Arabic RTL dashboard with the original Kh
 
 The private Flutter source now includes the Arabic employee directory route and the web platform entrypoint. The source workflow validates Flutter analysis, widget tests, and a production web build before the Pages workflow publishes the app.
 
-Web app URL: https://khalaffoodstuffs-erp.github.io/silsila-erp-web/
+Web app URL: https://khalaffoodstuffs-erp.github.io/khalaf-erp-web/
 
 The deployment workflow checks out the current `mobile/flutter-app` branch at build time. A successful Pages workflow confirms deployment; it does not by itself certify that every ERP module is production-ready.
 
@@ -128,7 +128,7 @@ The latest source update corrected the Dart widget-list and treasury dialog synt
 
 ## Latest source refresh
 
-The deployment workflow checks out the Flutter application from `khalaffoodstuffs-Erp/silsila-erp` on `mobile/flutter-app`. Latest UI refinement: official Khalaf branding is now used in the guest workspace header and navigation (`dae508306e717074380a0e6f499a84ad7fe8941f`).
+The deployment workflow checks out the Flutter application from `khalaffoodstuffs-Erp/khalaf-erp` on `mobile/flutter-app`. Latest UI refinement: official Khalaf branding is now used in the guest workspace header and navigation (`dae508306e717074380a0e6f499a84ad7fe8941f`).
 
 
 Executive dashboard refinement: `fb7a2a1d3359dd59afef6ebb03fba2fa74b37ee6`.
