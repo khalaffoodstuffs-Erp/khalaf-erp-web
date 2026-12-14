@@ -32,6 +32,15 @@ jobs:
           token: ${{ secrets.SOURCE_REPO_TOKEN }}
           path: source
 
+      - name: Verify current KHALAF source identity
+        working-directory: source/mobile
+        shell: bash
+        run: |
+          test -f assets/images/khalaf-mark.webp
+          grep -q 'KhalafColors' lib/theme/khalaf_theme.dart
+          grep -q '#5B360B' web/index.html
+          grep -q '#5B360B' pubspec.yaml
+
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
         with:
