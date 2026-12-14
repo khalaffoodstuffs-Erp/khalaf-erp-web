@@ -40,6 +40,8 @@ jobs:
           grep -q 'KhalafColors' lib/theme/khalaf_theme.dart
           grep -q '#5B360B' web/index.html
           grep -q '#5B360B' pubspec.yaml
+          grep -q '0xFF5B360B' test/khalaf_theme_test.dart
+          grep -q '0xFF238B57' test/theme_test.dart
 
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
